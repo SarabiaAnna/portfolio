@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', serif;
+    background-color: #5B8A54;
+    color: black;
+    text-align: center;
+}
+
+/* INTRO SECTION */
+.intro-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.intro-left {
+    text-align: left;
+    margin-right: 200px;
+    margin-left: -30%;
+}
+
+.intro-left h1 {
+    font-size: 32px;
+    margin-bottom: 80px;
+    text-align: left;
+    margin-right: 150px;
+    margin-left: 200px;
+    
+}
+
+.intro-center {
+    text-align: center;
+}
+
+
+/* NAVIGATION */
+nav {
+    background-color: #5B8A54;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* SECTION STYLE */
+.section {
+    padding: 80px 20px;
+    min-height: 100vh;
+}
+
+/* HEADINGS & TEXT */
+h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* PROFILE PIC */
+.profile-pic {
+    width: 250px;
+    height: 250px;
+    border-radius: 25px;
+    object-fit: cover;
+    margin: 20px 0;
+  text-align: left;
+}
+.profile-info{
+    text-align:left;
+}
+.profile-info h2 {
+  font-size: 1.5em;
+  margin-bottom: 0px;
+  margin-left: 5px;
+}
+.course {
+  font-style: italic;
+  font-size: 1em;
+  color: #000;
+  margin-left: 5px;
+  margin-top: 2px;
+}
+
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 100px;
+    padding: 40px 80px;
+    background-color: #5B8A54;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: left;
+    margin-left: 2opx;
+}
+
+.btn:hover {
+    background-color: transparent;
+}
+
+/* SKILLS IMAGE */
+.skills-img {
+    width: 250px;
+    margin-top: 20px;
+}
+/* CONTACT SECTION */
+#contact {
+    text-align: center;
+    background-color: #5B8A54;
+    color: black;
+}
+
+#contact h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    margin-left: 500px;
+    gap: 25px;
+}
+
+.contact-item {
+    text-align: left;
+}
+
+.contact-item b {
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.contact-item p {
+    font-size: 18px;
+    color: white;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+.intro-left {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .profile-pic {
+        width: 200px;
+        height: 200px;
+    }
+
+    h1, h2 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .btn {
+        padding: 8px 20px;
+        font-size: 14px;
+    }
+    #contact h2 {
+        font-size: 28px;
+    }
+
+    .contact-item b {
+        font-size: 18px;
+    }
+
+    .contact-item p {
+        font-size: 16px;
+    }
+}
